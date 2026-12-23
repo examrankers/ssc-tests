@@ -1,0 +1,53 @@
+{
+  "name": "ExamRankers — फ्री मॉक टेस्ट",
+  "short_name": "ExamRankers",
+  "description": "SSC, Railway, Banking, Defence और BPSC के फ्री मॉक टेस्ट — हिंदी व English। अभी 100% फ्री।",
+  "lang": "hi",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0c1a36",
+  "background_color": "#0c1a36",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "screenshots": [
+    {
+      "src": "assets/screenshot-mobile.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "ExamRankers — फ्री मॉक टेस्ट, हिंदी व English"
+    },
+    {
+      "src": "assets/screenshot-desktop.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "ExamRankers — SSC, Railway, Banking के फ्री मॉक टेस्ट"
+    }
+  ]
+}
